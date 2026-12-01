@@ -1,0 +1,20 @@
+# Outputs & Checkpoints
+outputs/
+*.csv
+llava_pope_lora*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
