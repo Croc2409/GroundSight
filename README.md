@@ -37,10 +37,11 @@ GroundSight/
 └── .gitignore
 ```
 
-## Datasets
+## Datasets & Sources
 Both datasets load automatically via Hugging Face `datasets`:
-- **Evaluation:** [`lmms-lab-encoder/POPE`](https://huggingface.co/datasets/lmms-lab-encoder/POPE) (9,000 Yes/No queries over COCO `val2014`)
-- **Contrastive Training:** [`visual-layer/coco-2014-vl-enriched`](https://huggingface.co/datasets/visual-layer/coco-2014-vl-enriched) (COCO `train2014`)
+- **Evaluation Benchmark:** [`lmms-lab-encoder/POPE`](https://huggingface.co/datasets/lmms-lab-encoder/POPE) — 9,000 Yes/No queries over 500 COCO `val2014` images from the POPE benchmark (*Li et al., EMNLP 2023*, [Paper](https://aclanthology.org/2023.emnlp-main.20/), [Official Repo](https://github.com/AoiDragon/POPE)).
+- **Contrastive Training Source:** [`visual-layer/coco-2014-vl-enriched`](https://huggingface.co/datasets/visual-layer/coco-2014-vl-enriched) — COCO `train2014` (82,081 annotated images; verified 0 image-ID overlap with POPE eval).
+- **Base VLM Backbone:** [`llava-hf/llava-1.5-7b-hf`](https://huggingface.co/llava-hf/llava-1.5-7b-hf).
 
 ## Usage
 

@@ -8,11 +8,11 @@ Large Vision–Language Models (VLMs) frequently exhibit **object hallucination*
 
 ## 2. Benchmark & Leakage-Free Training Dataset
 
-- **Evaluation Benchmark:** `lmms-lab-encoder/POPE` — **9,000** binary Yes/No probing queries over **500** COCO `val2014` images, evenly split across three sampling settings (**3,000** each):
+- **Evaluation Benchmark:** [`lmms-lab-encoder/POPE`](https://huggingface.co/datasets/lmms-lab-encoder/POPE) ([Li et al., EMNLP 2023](https://aclanthology.org/2023.emnlp-main.20/)) — **9,000** binary Yes/No probing queries over **500** COCO `val2014` images, evenly split across three sampling settings (**3,000** each):
   - **Random:** Absent objects sampled randomly.
   - **Popular:** Absent objects sampled from frequent object categories.
   - **Adversarial:** Absent objects chosen to exploit co-occurrence statistics with visible objects.
-- **Contrastive Training Data:** Constructed from `visual-layer/coco-2014-vl-enriched` (`train` split, 82,081 images). We verified **0 overlapping image IDs** between COCO train and POPE eval (`500` unique images) to guarantee zero data leakage.
+- **Contrastive Training Data:** Constructed from [`visual-layer/coco-2014-vl-enriched`](https://huggingface.co/datasets/visual-layer/coco-2014-vl-enriched) (`train` split, 82,081 images). We verified **0 overlapping image IDs** between COCO train and POPE eval (`500` unique images) to guarantee zero data leakage.
 - **Co-Occurrence Hard-Negative Mining:** From **10,000** sampled annotated COCO images (80-class vocabulary), each image yields one positive (`"yes"`) and one co-occurrence-weighted hard-negative (`"no"`) query (`9,000 / 1,000` photo-disjoint train/val split → **18,000** training / **2,000** validation examples, strictly 50/50 balanced).
 
 ---
